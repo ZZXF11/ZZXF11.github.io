@@ -624,5 +624,8 @@
       revealTargets.forEach((target)=>revealObserver.observe(target));
     }else revealTargets.forEach((target)=>target.classList.add('is-visible'));
   </script>
+  <!-- Visitor counting only; totals are intentionally not displayed on the homepage. -->
+  <div hidden aria-hidden="true" id="visitor-statistics"><span id="busuanzi_site_pv"></span><span id="busuanzi_site_uv"></span></div>
+  <script src="https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js" defer></script>
 </body>
 </html>
